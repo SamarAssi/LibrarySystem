@@ -1,0 +1,14 @@
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/bin/Debug/net10.0/LibrarySystem
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/bin/Debug/net10.0/LibrarySystem.deps.json
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/bin/Debug/net10.0/LibrarySystem.runtimeconfig.json
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/bin/Debug/net10.0/LibrarySystem.dll
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/bin/Debug/net10.0/LibrarySystem.pdb
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/obj/Debug/net10.0/LibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/obj/Debug/net10.0/LibrarySystem.AssemblyInfoInputs.cache
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/obj/Debug/net10.0/LibrarySystem.AssemblyInfo.cs
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/obj/Debug/net10.0/LibrarySystem.csproj.CoreCompileInputs.cache
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/obj/Debug/net10.0/LibrarySystem.dll
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/obj/Debug/net10.0/refint/LibrarySystem.dll
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/obj/Debug/net10.0/LibrarySystem.pdb
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/obj/Debug/net10.0/LibrarySystem.genruntimeconfig.cache
+/Users/samarassi/Desktop/BackendDevelopmentCourse/LibrarySystem/obj/Debug/net10.0/ref/LibrarySystem.dll
